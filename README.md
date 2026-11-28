@@ -1,11 +1,11 @@
 
 # 👋 Hi, I'm Shreyas Goud
 
-💻 Developer | 🤖 AI Enthusiast | 🚀 Computer Science Student
+💻 Computer Science Student | 🚀 Full-Stack Developer | 🤖 AI Enthusiast
 
-I'm passionate about technology, software development, problem-solving, and building practical solutions.
+I'm passionate about technology, software development, problem-solving, and building practical applications.
 
-I enjoy exploring Web Development, App Development, Artificial Intelligence, and new technologies. I love building projects and turning ideas into real-world applications.
+I enjoy exploring Web Development, App Development, Artificial Intelligence, and modern technologies. I love building projects, learning new skills, and turning ideas into real-world applications.
 
 ---
 
@@ -13,7 +13,7 @@ I enjoy exploring Web Development, App Development, Artificial Intelligence, and
 
 - 🎓 Computer Science Student
 - 🤖 Exploring Artificial Intelligence
-- 🌐 Interested in Full-Stack Development
+- 🌐 Full-Stack Developer
 - 🧠 Practicing Data Structures & Problem Solving
 - 🚀 Building practical applications
 - 🏆 Interested in Hackathons and Innovation
@@ -101,6 +101,14 @@ I enjoy exploring Web Development, App Development, Artificial Intelligence, and
 <p align="center">
   <a href="https://github.com/ShreyasGoud-2007">
     <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+
+  <a href="https://www.linkedin.com/in/chetty-shreyas-goud-0367bb424/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+
+  <a href="mailto:chettyshreyasgoud2007@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
 
