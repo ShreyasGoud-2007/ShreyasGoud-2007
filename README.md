@@ -1,22 +1,22 @@
 
-# 👋 Hi, I'm Chetty Shreyas Goud
+# 👋 Hi, I'm Shreyas Goud
 
-💻 Computer Science Student | 🚀 Developer | 🤖 AI Enthusiast
+💻 Developer | 🤖 AI Enthusiast | 🚀 Computer Science Student
 
-I'm a student passionate about technology, software development, problem-solving, and building practical applications.
+I'm passionate about technology, software development, problem-solving, and building practical solutions.
 
-I enjoy exploring Web Development, App Development, Artificial Intelligence, and emerging technologies. I love building projects and turning ideas into real-world solutions.
+I enjoy exploring Web Development, App Development, Artificial Intelligence, and new technologies. I love building projects and turning ideas into real-world applications.
 
 ---
 
 ## 🧑‍💻 About Me
 
 - 🎓 Computer Science Student
-- 🤖 Interested in AI and Generative AI
-- 🌐 Exploring Full-Stack Development
+- 🤖 Exploring Artificial Intelligence
+- 🌐 Interested in Full-Stack Development
 - 🧠 Practicing Data Structures & Problem Solving
 - 🚀 Building practical applications
-- 🛠️ Interested in Hackathons and innovative projects
+- 🏆 Interested in Hackathons and Innovation
 
 ---
 
@@ -25,53 +25,87 @@ I enjoy exploring Web Development, App Development, Artificial Intelligence, and
 ### Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,c,java,js,ts" />
+  <img src="https://skillicons.dev/icons?i=python,c,java,js,ts" />
 </p>
 
 ### Frontend Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind" />
 </p>
 
-### Backend & Database
+### Backend Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,fastapi,supabase,firebase,postgres" />
+  <img src="https://skillicons.dev/icons?i=nodejs,fastapi" />
 </p>
 
-### Tools
+### Database
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,androidstudio,figma" />
+  <img src="https://skillicons.dev/icons?i=supabase,firebase,postgres,mysql" />
+</p>
+
+### Mobile Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=expo,flutter" />
+</p>
+
+### Tools & Deployment
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,vscode,vercel" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/FlutterFlow-Development-blue?style=for-the-badge&logo=flutter&logoColor=white" />
 </p>
 
 ---
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ShreyasGoud-2007&show_icons=true&theme=tokyonight&hide_border=true" />
+</p>
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight)
+---
+
+## 🔥 GitHub Streak
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ShreyasGoud-2007&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## 📈 Top Languages
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShreyasGoud-2007&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
 ---
 
 ## 🐍 Contribution Snake
 
-![Snake animation](https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake.svg)
-
----
-
-## 🧩 LeetCode
-
-![LeetCode Stats](https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=dark&font=baloo&ext=heatmap)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ShreyasGoud-2007/ShreyasGoud-2007/output/github-contribution-grid-snake.svg" />
+</p>
 
 ---
 
 ## 🌐 Connect With Me
 
-<p>
-<a href="https://github.com/YOUR_USERNAME">
-<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+<p align="center">
+  <a href="https://github.com/ShreyasGoud-2007">
+    <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ShreyasGoud-2007&color=blueviolet&style=flat-square&label=Profile+Views" />
 </p>
